@@ -1,2 +1,2 @@
 # amar
-thsi project is for test 
+this project is for test 
